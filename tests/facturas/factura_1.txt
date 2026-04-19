@@ -1,0 +1,7 @@
+Cliente: Gabriel
+Dirección: Carrera 9 #3- 00
+----------------
+----------------
+Precio Neto:  0
+IVA:          0
+Precio Total: 0
